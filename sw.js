@@ -4,7 +4,7 @@
    (analytics, fonts, giscus, GitHub API) bypass the worker entirely. */
 'use strict';
 
-var CACHE = 'td-1798569566';
+var CACHE = 'td-1798654803';
 var OFFLINE = '/offline/';
 var CORE = [
   '/',
